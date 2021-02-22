@@ -1,6 +1,8 @@
 Mischellaneous things written down during development.
-These notes are made when I was making this PR https://github.com/niklasf/stockfish.wasm/pull/30.
-Originally at https://github.com/hi-ogawa/stockfish.wasm/wiki/NOTE, but copied to here.
+
+I took these notes when I was making this PR https://github.com/niklasf/stockfish.wasm/pull/30.
+
+Originally at https://github.com/hi-ogawa/stockfish.wasm/wiki/NOTE, but not it's copied to here.
 
 Build and Run
 
