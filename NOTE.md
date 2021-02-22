@@ -2,7 +2,7 @@ Mischellaneous things written down during development.
 
 I took these notes when I was making this PR https://github.com/niklasf/stockfish.wasm/pull/30.
 
-Originally at https://github.com/hi-ogawa/stockfish.wasm/wiki/NOTE, but not it's copied to here.
+Originally at https://github.com/hi-ogawa/stockfish.wasm/wiki/NOTE, but now it's copied to here.
 
 Build and Run
 
