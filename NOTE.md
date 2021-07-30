@@ -1,3 +1,7 @@
+Disclaimer: These notes might not be relevant to the current code base since these were used when developing the branch [emscripten-76daa88c-2.0.11](https://github.com/hi-ogawa/Stockfish/commits/emscripten-76daa88c-2.0.11).
+
+---
+
 Mischellaneous things written down during development.
 
 I took these notes when I was making this PR https://github.com/niklasf/stockfish.wasm/pull/30.
