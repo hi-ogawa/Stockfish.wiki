@@ -3,7 +3,9 @@ and also in the hope of merging this back to the upstream,
 I decided to rebase commits on the upstream master when developing for the new version release.
 I also change Github setting's default branch accordingly.
 
-To make it easier to differentiate branches, I employ this branch naming convention: `emscripten-<rebase top of upstream commit>-<emscripten version>`.
+To make it easier to differentiate branches, I employ this branch naming convention:
+
+`emscripten-<rebase top of upstream commit>-<emsdk/emscripten version to be used>`.
 
 Currently, there mainly exists four main branches as follows:
 
