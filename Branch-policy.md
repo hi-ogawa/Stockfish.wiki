@@ -7,7 +7,7 @@ To make it easier to differentiate branches, I employ this branch naming convent
 
 `emscripten-<rebase top of upstream commit>-<emsdk/emscripten version to be used>`.
 
-Currently, there exist four notable branches as follows:
+Currently, there exist following branches:
 
 
 | Branch | Detail |
