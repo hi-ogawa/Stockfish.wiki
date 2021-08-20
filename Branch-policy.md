@@ -1,6 +1,6 @@
 Due to the nature of this fork (fast-moving/flakiness of many parts, including upstream stockfish, emscripten, wasm simd spec, etc...)
 and also in the hope of merging this back to the upstream,
-I decided to rebase commits on the upstream master when developing for the new version release.
+I decided to rebase commits on the upstream master frequently.
 I also change Github setting's default branch accordingly.
 
 To make it easier to differentiate branches, I employ this branch naming convention:
