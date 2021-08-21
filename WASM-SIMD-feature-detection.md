@@ -1,4 +1,4 @@
-There was `feature_detection.wat` and `feature_detection.{wasm}` in the repository but removed, which was originally generated as below:
+There was `feature_detection.wat` and `feature_detection.wasm` in the repository but removed, which was originally generated as below:
 
 ```wat
 ;;
