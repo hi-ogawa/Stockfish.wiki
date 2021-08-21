@@ -1,4 +1,4 @@
-NOTE: There is a new issue regarding `i32x4.trunc_sat_f64x2_u_zero`. (see https://github.com/ornicar/lila/issues/9623)
+TODO: There is a new issue regarding `i32x4.trunc_sat_f64x2_u_zero`. (see https://github.com/ornicar/lila/issues/9623)
 
 There was `feature_detection.wat` and [`feature_detection.wasm`](https://github.com/hi-ogawa/Stockfish/blob/emscripten/src/emscripten/misc/feature_detection.wat) in the repository but now they are removed, which was originally generated like below:
 
@@ -23,7 +23,7 @@ There was `feature_detection.wat` and [`feature_detection.wasm`](https://github.
 )
 ```
  
-For verifing WASM SIMD capability of javascript runtime, you can use `WebAssembly.validate` with the binary code of `feature_detection.wasm`:
+For verifing WASM SIMD capability of a javascript runtime, you can use `WebAssembly.validate` with the raw binary code of `feature_detection.wasm`:
 
 ```
 const source = Uint8Array.from([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 7, 8, 1, 4, 116, 101, 115, 116, 0, 0, 10, 15, 1, 13, 0, 65, 0, 253, 17, 65, 0, 253, 17, 253, 186, 1, 11]);
