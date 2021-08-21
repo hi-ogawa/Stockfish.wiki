@@ -1,3 +1,5 @@
+NOTE: There is a new issue regarding `i32x4.trunc_sat_f64x2_u_zero`. (see https://github.com/ornicar/lila/issues/9623)
+
 There was `feature_detection.wat` and [`feature_detection.wasm`](https://github.com/hi-ogawa/Stockfish/blob/emscripten/src/emscripten/misc/feature_detection.wat) in the repository but now they are removed, which was originally generated like below:
 
 ```wat
